@@ -6338,5 +6338,513 @@
  "https://nltimes.nl/2026/12/01/hack-hema-supplier-exposes-personal-data-500000-customers": {
   "date": "2026-12-02",
   "status": "publicada"
+ },
+ "http://www.df.cl/internacional/politica/feijoo-y-abascal-formalizan-las-negociaciones-para-formar-gobierno-en": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/economia-y-politica/macro/encuesta-del-banco-central-empresas-mantienen-su-proyeccion-de-inflacion-a": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/primer-click/futuros-de-wall-street-caen-a-la-espera-de-nueva-audiencia-de-jensen-huang": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/empresas/mineria/bhp-y-lundin-deciden-impulsar-primera-etapa-del-megaproyecto-vicuna-en-la": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/df-lab/tech-empresas/vest-brain-alista-ensayos-clinicos-en-eeuu-de-su-tecnologia-basada-en": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/internacional/economia/brasil-pone-fin-a-cinco-anos-de-crecimiento-y-aumenta-la-presion-sobre-el": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/economia-y-politica/congreso/quiroz-oficializa-inicio-de-negociaciones-y-busca-un-acuerdo-amplio-para": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.latercera.com/publirreportajes/noticia/hackathon-social-de-ia-ucduoc-uc-2026-inteligencia-artificial-para-que-nadie-se-quede-atras/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.latercera.com/nacional/noticia/los-delitos-que-dejaron-en-prision-a-conductor-del-camion-que-embistio-al-furgon-que-manejaba-el-carabinero-camilo-jara/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.latercera.com/el-deportivo/noticia/168-paginas-dos-clubes-en-la-lupa-y-el-oficial-de-cumplimiento-recopilando-datos-las-denuncias-que-inquietan-a-la-anfp/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.latercera.com/culto/noticia/robert-pattinson-las-5-mejores-peliculas-segun-imdb-y-donde-verlas-en-streaming/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/politica/parisi-kaiser-matthei-boric-bachelet/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/politica/frase-kast-que-sorprendio-al-gabinete/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/negocios/ruta-78-puerto-san-antonio-carretera-mop/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/negocios/historia-expansion-marca-kombuchacha/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/nacional/cde-corte-suprema-desafuero-calisto/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/politica/firmas-castro-vodanovic-declaracion/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/policial/robos/hombre-fue-atacado-a-disparos-por-delincuentes-que-le-robaron-50-millones/2026-12-03/084723.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/policial/robo-de-vehiculos/huechuraba-sujetos-arrastraron-a-conductor-de-aplicacion-por-casi-30/2026-12-03/083727.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/judicial/gendarmeria/nuevos-allanamientos-en-carceles-dejan-a-29-gendarmes-detenidos-por/2026-12-03/081709.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/superintendente-no-hay-un-problema-inminente-de-corte-de-agua-pero/2026-12-03/075525.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/judicial/corte-excarcelo-al-papa-del-subsecretario-pavez/2026-12-02/231813.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/ff-aa-y-de-orden/ejercito/dos-caballos-murieron-en-accidente-durante-exhibicion-del-ejercito/2026-12-02/221019.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/policial/robos/comercio-y-turismo-de-valparaiso-en-alerta-por-banda-juvenil-la-jauria/2026-12-02/213721.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/presidente-kast/presidente-kast-encabezo-encendido-de-arbol-navideno-frente-a-la-moneda/2026-12-02/212803.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/opinion/cartas/regulacion-de-las-apuestas-en-linea": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/opinion/cartas/donde-esta-el-verdadero-lastre-minero": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/opinion/editorial/institucionalidad-modelo-del-banco-central": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/negocios/claves-dupla-walker-para-liderar-cpc/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/nacional/suprema-abre-nueva-pugna-con-rabat/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/afteroffice/estado-la-pieza-olvidada-crecimiento/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ex-ante.cl/negocios/desempleo-informe-unab-chile-trabajo/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/policial/violencia-intrafamiliar/carabineros-detuvo-a-enfermero-por-parricidio-frustrado-de-su-hijo-en/2026-12-02/204221.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/region-del-biobio/corte-de-luz-en-biobio-dejo-a-mas-de-100-mil-clientes-sin-suministro/2026-12-02/202234.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/sma-ordeno-medidas-urgentes-a-anglo-american-por-descargas-en-afluente/2026-12-02/190230.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/ciudades/santiago/providencia-denuncia-ataque-con-pintura-contra-monumento-a-baquedano/2026-12-02/175109.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/consumidores/combustibles/enap-precios-de-las-gasolinas-caen-este-jueves-y-el-del-diesel-no-varia/2026-12-02/174909.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.cooperativa.cl/noticias/pais/ciudades/santiago/red-de-comunas-inteligentes-de-santiago-realizara-su-segundo-encuentro/2026-12-02/172327.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "http://www.df.cl/mercados/divisas/el-bitcoin-se-hunde-a-un-minimo-en-mas-de-dos-anos-por-los-crecientes": {
+  "date": "2026-12-03",
+  "status": "publicada"
+ },
+ "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/sheffield-shield-lance-morris-wickets-sheffield-shield/107459298": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/fremantle-dockers-wharfie-time-grand-final-loss/107458982": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/justin-langer-on-2021-bowlers-statement-sandpapergate/107458798": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/australian-open-golf-rory-mcilroy-kingston-heath/107454726": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/ben-stokes-sandpapergate-australia-england-ashes/107455790": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/cycling-oliver-peace-fumes-fined-traffic-tour-de-flanders/107455578": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://theconversation.com/cyber-attacks-are-on-the-rise-in-nz-heres-how-households-and-businesses-can-limit-the-impact-297641": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://theconversation.com/astronomers-unveil-the-most-precise-3d-map-of-the-milky-way-ever-compiled-297980": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://theconversation.com/can-australias-summer-music-festivals-weather-the-rising-cost-of-climate-risk-297297": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.itnews.com.au/news/cba-appoints-new-retail-and-business-bank-cios-630833?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.itnews.com.au/news/how-melba-is-building-one-culture-across-80-workplaces-630851?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.itnews.com.au/feature/digital-asset-management-ensures-content-translates-into-business-value-630378?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/epl-wrap-united-lose-newcastle-arsenal-draw-liverpool-win/107455398": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/racing-nsw-horse-euthanasia-guidelines-so-you-are-skip-bin/107454414": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/swimming-lani-pallister-breaks-800m-record-world-championships/107454814": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/australian-children-failing-exercise-standards-report-card/107450590": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/wallaroos-in-the-dark-ahead-of-full-time-professionalism/107453384": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/cricket-mitch-marsh-not-sure-sandpaper-truth-forum-t20-hundred/107454728": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.abc.net.au/news/2026-12-03/matildas-fresh-faces-impress-alongside-colombia-star-caicedo/107454272": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.itnews.com.au/news/bunnings-to-deploy-facial-recognition-from-early-2027-630766?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.itnews.com.au/news/ai-agents-helped-steal-93000-australian-card-numbers-630745?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+": {
+  "date": "2026-12-03",
+  "status": "publicada"
+ },
+ "https://www.itnews.com.au/news/nsa-says-get-off-tls-12-to-start-post-quantum-migration-630834?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+": {
+  "date": "2026-12-03",
+  "status": "publicada"
+ },
+ "https://www.rnz.co.nz/news/business/2983377/apple-and-petfood-exporter-scales-named-company-of-the-year": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/2982673/rnz-pauses-further-job-cuts-union-says-litigation-to-continue": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/2982513/first-home-buyers-see-opportunity-in-weak-housing-market": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/2980391/nova-energy-faces-complaint-over-power-cuts-to-home-of-potentially-medically-dependent-consumer": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/2969233/thousands-of-jobs-at-stake-as-gas-supply-shrinks-industry-warns": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/economy/141318/help-us-expand-our-inventory-useful-quotes-appear-bottom-every-page": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/bonds/141324/nz-govt-bond-tender-1020-tender-date-3-dec-2026": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/public-policy/141323/green-mp-bhen-goodsir-banking-regulation-aml-and-wanting-see-shift-how-we-look": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/public-policy/141305/%E2%80%98100-pure%E2%80%99-new-scorecard-ranks-new-zealand-just-75th-its-relationship-%C2%A0nature": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/property/141322/november-quiet-sales-month-barfoot-thompson-selling-prices-were-slightly-firmer": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/investing/141320/nouriel-roubini-argues-despite-heightened-market-volatility-dire-warnings-about": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/rural-news/141313/anzs-matt-dilly-explains-why-dairy-proteins-are-hot-demand-and-why-whey-protein": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/technology/141303/westpacs-luci-ellis-says-productivity-benefits-ai-are-coming-perhaps-sooner-some": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/currencies/141314/market-movements-well-contained-us-treasuries-have-traded-tight-range-eur-falls": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/economy/141312/us-mortgage-applications-drop-us-jobs-gains-modest-us-crude-oil-stocks-rise-japan": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.interest.co.nz/property/141309/housing-values-continued-declining-november-no-sign-recovery-says-cotality": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://itbrief.co.nz/story/manhattan-named-gartner-leader-in-order-management": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://itbrief.co.nz/story/aws-adds-three-continuum-security-tools-for-ai-agents": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://itbrief.co.nz/story/amazon-unveils-trainium3sr-for-faster-ai-inference": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://itbrief.co.nz/story/aws-unveils-bedrock-gateway-to-curb-ai-model-spend": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://itbrief.co.nz/story/aws-launches-amazon-ergo-open-weight-reasoning-model": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://itbrief.co.nz/story/aws-launches-context-graph-to-help-ai-agents-on-data": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://itbrief.co.nz/story/amazon-web-services-launches-greenlight-for-ai-agents": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://itbrief.co.nz/story/aws-launches-project-c2-to-spot-rare-software-bugs": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://itbrief.co.nz/story/palo-alto-networks-flags-ai-agents-cloud-security-risks": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.reseller.co.nz/article/4256076/saviynt-appoints-talib-yousry-as-apj-channel-head-2.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.reseller.co.nz/article/4256050/ncsc-urges-kiwis-to-check-exposed-accounts-as-ai-powered-cyber-crime-accelerates.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/political/2974021/government-deficit-smaller-than-forecast-but-debt-and-spending-pressures-remain": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/2972544/fonterra-s-first-quarter-profit-nearly-doubles": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/2969419/westpac-ditches-special-home-loan-rates": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/2967901/do-new-zealanders-know-where-their-pork-comes-from": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/2968442/tvnz-launching-mobile-service-a-natural-move-for-company-ceo-says": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/2968187/new-zealand-made-restaurant-booking-platform-looks-to-compete-with-global-giants": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/business/live/2026-11-30-business-briefs": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.reseller.co.nz/article/4255940/how-ai-is-changing-the-economics-of-consulting-for-slalom-2.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.reseller.co.nz/article/4255918/tvnz-to-enter-mobile-market-fray-as-boost-mobile-goes-live.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.rnz.co.nz/news/media-technology/2981970/bank-account-numbers-accessed-in-allied-media-cyber-attack": {
+  "date": "2026-12-03",
+  "status": "publicada"
+ },
+ "https://itbrief.co.nz/story/aws-anthropic-bring-claude-on-premises-for-clients": {
+  "date": "2026-12-03",
+  "status": "publicada"
+ },
+ "https://nltimes.nl/2026/12/03/police-arrest-drug-dealing-sinterklaas-finding-nearly-100-packets": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://nltimes.nl/2026/12/03/dutch-lawmakers-urge-us-congress-reject-law-cut-asmls-revenue-10": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://nltimes.nl/2026/12/03/court-evicts-couple-owns-22-homes-social-housing-apartment": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://nltimes.nl/2026/12/03/bankzitters-playing-video-games-watched-youtube-video-netherlands": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://nltimes.nl/2026/12/03/women-seeking-specialist-help-menopause-period-related-issues": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://nltimes.nl/2026/12/03/mona-keijzer-launch-new-right-wing-party-provincial-elections": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://nltimes.nl/2026/12/03/high-government-debts-hinder-effective-inflation-management-dnb": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://nltimes.nl/2026/12/03/759-road-fatalities-netherlands-last-year-highest-figure-20-years": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://nltimes.nl/2026/12/03/nearly-20-percent-aid-service-workers-netherlands-received-death-threats": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.dutchnews.nl/2026/12/anti-smoking-campaigners-file-complaint-against-philip-morris/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.dutchnews.nl/2026/12/barge-skipper-taken-to-hospital-after-collision-with-bridge/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.dutchnews.nl/2026/12/klm-stops-flights-to-serbia-over-russian-gas-sanctions/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.dutchnews.nl/2026/12/crackdown-on-freelance-working-has-not-improved-job-security/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.dutchnews.nl/2026/12/one-person-in-hospital-after-bus-collides-with-three-vehicles/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.dutchnews.nl/2026/12/fortuna-sittard-crush-twentes-dutch-cup-hopes-in-second-round/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.dutchnews.nl/2026/12/blood-bank-forced-to-bin-samples-because-of-weight-loss-drugs/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://www.dutchnews.nl/2026/12/third-suspect-arrested-over-nationwide-railway-sabotage-campaign/": {
+  "date": "2026-12-03",
+  "status": "descartada"
+ },
+ "https://nltimes.nl/2026/12/03/80-gift-cards-unusable-amid-holiday-rush-due-cyberattack": {
+  "date": "2026-12-03",
+  "status": "publicada"
+ },
+ "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply": {
+  "date": "2026-12-03",
+  "status": "publicada"
  }
 }
