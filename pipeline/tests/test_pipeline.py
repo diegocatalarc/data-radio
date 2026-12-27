@@ -82,6 +82,40 @@ def test_deepseek_request_shape(monkeypatch):
     assert sent[1]["response_format"] == {"type": "json_object"}
 
 
+
+def test_openrouter_request_shape_and_error_in_200(monkeypatch):
+    import httpx
+    from meridiano import llm as llm_mod
+    monkeypatch.setenv("OPENROUTER_API_KEY", "k")
+    monkeypatch.setattr(llm_mod.time, "sleep", lambda s: None)
+    sent, replies = [], [{"error": {"code": 502, "message": "caído"}},
+                         {"choices": [{"finish_reason": "error", "message": {"content": '{"ok": 0}'}}]}]
+    def fake_post(url, json=None, headers=None, timeout=None):
+        sent.append((url, json))
+        data = replies.pop(0) if replies else {"choices": [{"message": {"content": '{"ok": 1}'}}]}
+        return httpx.Response(200, json=data, request=httpx.Request("POST", url))
+    monkeypatch.setattr(llm_mod.httpx, "post", fake_post)
+    l = LLM("openrouter")
+    assert l.json("deepseek/x", "json", "u") == {"ok": 1} and len(sent) == 3   # reintenta ambos fallos
+    url, body = sent[0]
+    assert url == "https://openrouter.ai/api/v1/chat/completions" and body["model"] == "deepseek/x"
+    assert body["reasoning"] == {"effort": "none"} and "thinking" not in body
+    l.json("deepseek/x:thinking", "json", "u")
+    assert sent[-1][1]["model"] == "deepseek/x" and sent[-1][1]["reasoning"] == {"effort": "high"}
+    assert LLM.split_model("a/b:free") == ("a/b:free", False)
+
+
+def test_ci_without_key_fails_instead_of_mocking(monkeypatch):
+    import pytest
+    from meridiano.__main__ import main
+    monkeypatch.setenv("CI", "true")
+    monkeypatch.setenv("MERIDIANO_PROVIDER", "openrouter")
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
+    monkeypatch.delenv("MERIDIANO_MOCK", raising=False)
+    with pytest.raises(SystemExit, match="OPENROUTER_API_KEY"):
+        main(["run", "--dry-run"])
+
+
 # ---------- Compilado semanal ----------
 from datetime import date
 from meridiano.semanal import director as semanal, fuente

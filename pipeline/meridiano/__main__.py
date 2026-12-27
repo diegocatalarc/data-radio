@@ -46,7 +46,11 @@ def main(argv=None):
 
     if a.mock:
         os.environ["MERIDIANO_MOCK"] = "1"
-    from .llm import mock_enabled
+    from .llm import PROVIDERS, current_provider, mock_enabled
+
+    # En GitHub Actions, sin clave se pasaría a modo simulado y el flujo terminaría en verde sin publicar.
+    if os.environ.get("CI") and mock_enabled() and os.environ.get("MERIDIANO_MOCK") != "1":
+        sys.exit(f"Falta el secreto {PROVIDERS[current_provider()]['key_env']} (proveedor: {current_provider()})")
 
     if a.cmd == "semanal":
         from .semanal import director as semanal, fuente
