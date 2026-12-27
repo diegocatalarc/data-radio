@@ -24,8 +24,8 @@ jobs:
       - run: pip install -e pipeline
       - name: Ejecutar pipeline editorial
         env:
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}   # solo si vuelves a provider: deepseek
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}   # solo con provider: openrouter
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: python -m meridiano run
         working-directory: pipeline
       - name: Guardar notas nuevas

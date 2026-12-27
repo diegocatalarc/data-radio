@@ -32,7 +32,7 @@ Despliegue: Cloudflare Pages / GitHub Pages con build `cd site && npm ci && npm 
 
 ## Puesta en marcha en GitHub (2 ajustes, una sola vez)
 1. **Settings → Pages → Source: GitHub Actions.**
-2. **Settings → Secrets and variables → Actions → New repository secret:** `OPENROUTER_API_KEY`.
+2. **Settings → Secrets and variables → Actions → New repository secret:** `DEEPSEEK_API_KEY`.
 
 Luego, pestaña **Actions → "Meridiano diario" → Run workflow**. Cada día a las 10:17 UTC genera las notas, las guarda en el repo y republica el sitio, todo en el mismo workflow.
 La publicación es automática: revisa de vez en cuando las notas nuevas (o el commit "Notas del día") y ajusta `min_score` y los prompts si ves errores.
@@ -42,7 +42,7 @@ La publicación es automática: revisa de vez en cuando las notas nuevas (o el c
 cd pipeline && python -m venv .venv && .venv/bin/pip install -e ".[dev]"
 .venv/bin/python -m meridiano check-sources     # ¿responden las fuentes?
 .venv/bin/python -m meridiano run --mock        # prueba el flujo sin IA (salida en .mock_out)
-export OPENROUTER_API_KEY=...                   # proveedor en config.yaml (openrouter | deepseek | anthropic)
+export DEEPSEEK_API_KEY=...                     # proveedor en config.yaml (deepseek | openrouter | anthropic)
 .venv/bin/python -m meridiano run --dry-run     # IA real, sin escribir nada
 .venv/bin/python -m meridiano run               # escribe notas en site/src/content/notas
 .venv/bin/python -m pytest                      # tests

@@ -2,14 +2,14 @@
 language: es
 
 # Proveedor de IA: openrouter | deepseek | anthropic
-provider: openrouter
+provider: deepseek
 
-models:                       # ids de OpenRouter; el sufijo :thinking activa el razonamiento
-  scout: deepseek/deepseek-v4.1-flash-1214       # investigador: puntuar relevancia (alto volumen, barato)
-  writer: deepseek/deepseek-v4.1-flash-1214      # redactor
-  reviewer: deepseek/deepseek-v4.1-flash-1214:thinking   # revisor de hechos: aquí sí conviene razonar
-  editor: deepseek/deepseek-v4.1-flash-1214      # editor
-  # Con deepseek (API directa): deepseek-flash y deepseek-flash:thinking (también en weekly)
+models:                       # nombres de la API de DeepSeek; el sufijo :thinking activa el razonamiento
+  scout: deepseek-flash       # investigador: puntuar relevancia (alto volumen, barato)
+  writer: deepseek-flash      # redactor
+  reviewer: deepseek-flash:thinking   # revisor de hechos: aquí sí conviene razonar
+  editor: deepseek-flash      # editor
+  # Con openrouter: deepseek/deepseek-v4.1-flash-1214, con o sin :thinking (también en weekly)
   # Con anthropic: claude-haiku-5-5 (scout) y claude-sonnet-5-5 (resto)
 
 limits:
@@ -23,8 +23,8 @@ limits:
 # Compilado semanal: trabaja sobre las notas ya publicadas (python -m meridiano semanal)
 weekly:
   models:
-    director: deepseek/deepseek-v4.1-flash-1214:thinking   # agrupa en temas transversales y elige la destacada
-    editor: deepseek/deepseek-v4.1-flash-1214              # redacta conectando notas; no puede inventar cifras
+    director: deepseek-flash:thinking   # agrupa en temas transversales y elige la destacada
+    editor: deepseek-flash              # redacta conectando notas; no puede inventar cifras
   min_notes: 4                # con menos notas en la semana no se publica compilado
   max_themes: 5
   max_revisions: 2            # reintentos si el editor introduce cifras sin respaldo
